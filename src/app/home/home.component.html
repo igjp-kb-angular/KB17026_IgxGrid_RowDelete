@@ -1,0 +1,16 @@
+<div style="max-width: 500px; padding: 24px; margin: auto; display: flex; flex-direction: column; gap: 24px">
+  <igx-grid
+    [data]="sampleData"
+    primaryKey="id"
+    [autoGenerate]="false"
+    (rowDelete)="onRowDelete($event)"
+    [rowEditable]="true"
+  >
+    <igx-action-strip #actionstrip>
+      <igx-grid-editing-actions [deleteRow]="true"></igx-grid-editing-actions>
+    </igx-action-strip>
+    <igx-column field="name" header="Name"></igx-column>
+    <igx-column field="country" header="Country"></igx-column>
+    <igx-column field="age" header="Age" dataType="number"></igx-column>
+  </igx-grid>
+</div>
